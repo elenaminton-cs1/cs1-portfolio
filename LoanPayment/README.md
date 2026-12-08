@@ -1,4 +1,6 @@
 LoanPayment
+## Screenshot
+loanpaymentoutput.png
 ## Description
 This program write a function that recieves the loan principal, annual interest rate, number of years and returns the monthly loan payment.
 
