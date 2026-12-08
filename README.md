@@ -1,7 +1,7 @@
 # cs1-portfolio
 Projects completed in Computer Science I
 
-My name is Elena. This portfolio includes projects I completed in Computer Science I.
+My name is Elena Minton. This portfolio includes projects I completed in Computer Science I.
 
 ## Skills Practiced:
 - Variables
