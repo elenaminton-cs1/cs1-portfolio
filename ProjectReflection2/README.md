@@ -22,7 +22,5 @@ I would improve the game by adding more options for the player and making it pos
 - Random numbers
 - While loops
 - If statements
-
-Variables
-
-Input and output
+- Variables
+- Input and output
