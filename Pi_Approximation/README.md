@@ -1,4 +1,6 @@
 Pi Approximation
+## Screenshot
+pioutput.png
 ## Description
 This program asks the user for an error tolerance. Then the program prints pi approximation using the infinate sum up until that error tolerence is reached.
 
