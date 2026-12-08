@@ -1,4 +1,6 @@
 PayCheck
+## Screenshot
+paycheckoutput.png
 ## Description
 This program will read your number of hours and your hourly rate then output your pay.
 
