@@ -1,4 +1,6 @@
 RightTriangles
+## Screenshot
+righttrianglesoutput.png
 ## Description
 This program will read 3 integers from the user and then determines whether they could be the sides of a right triangle.
 
@@ -14,7 +16,7 @@ This program will read 3 integers from the user and then determines whether they
 - 
 
 
-## Furture Improvments
+## Future Improvments
 - 
 - 
 - 
