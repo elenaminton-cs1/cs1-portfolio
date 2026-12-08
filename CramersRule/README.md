@@ -1,6 +1,6 @@
 CramersRule
 ## Screenshot
-cramersrule.png
+cramersruleoutput.png
 ## Description
 This program uses Cramer's Rule to find the solution of a system of three linear equations in three variables.
 
