@@ -14,7 +14,7 @@ This program asks the user for an error tolerance. Then the program prints pi ap
 - 
 
 
-## Furture Improvments
+## Future Improvments
 - 
 - 
 - 
